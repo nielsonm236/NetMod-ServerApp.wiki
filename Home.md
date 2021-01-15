@@ -7,6 +7,8 @@ A followup video has been added showing the 8 Output / 8 Input and 16 Input feat
 
 And another video added showing where to buy materials and how to reprogram the module: https://www.youtube.com/watch?v=qs8pDi7ET4s
 
-8/12/2020: I'm working on an MQTT interface for the Network Module. Not sure if that will work, but it looks promising at this time. I will update as this moves along.
+Aug 12 2020: I'm working on an MQTT interface for the Network Module. Not sure if that will work, but it looks promising at this time. I will update as this moves along.
+Jan 15 2021: Basic MQTT functionality was released in Dec 2020. Working on a much improved Browser presentation with the help of co-developers. Expect this to release soon.
+
 
 
