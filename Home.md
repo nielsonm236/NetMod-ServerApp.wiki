@@ -1,6 +1,6 @@
 Welcome to the NetMod-ServerApp wiki!
 
-The Word/ODT/PDF document on the opening GitHub page provides detailed instructions on how to program and use the Network Module. Link:
+The "Network Module Reprogram Doc" in Word/ODT/PDF format on the opening GitHub page provides detailed instructions on how to program and use the Network Module. Link:
 https://github.com/nielsonm236/NetMod-ServerApp
 
 YouTube videos that demonstrate the re-programmed module and show how to do the programming. Here's the first one:
