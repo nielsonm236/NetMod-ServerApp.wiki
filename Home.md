@@ -7,12 +7,17 @@ https://github.com/nielsonm236/NetMod-ServerApp
 
 ## Configuration
 ![Configuration help](./images/Configuration_Help.png)
+![Features help](./images/Features_Help.png)
 
 ## IO Control
 ![IO Control help](./images/IO_Control_Help.png)
+You should change the IO Type first (Input/Output/Disable) THEN come back and make changes to the Invert and Boot State settings.
 
 ## MAC Help
 ![MAC Help](./images/MAC_Help.png)
+
+## REST Help
+![REST Help](./images/REST_Help.png)
 
 ## YouTube
 YouTube videos are available that demonstrate the re-programmed module and show how to do the programming. The Browser GUI has evolved quickly so these videos are a little out of date but should still be useful.
