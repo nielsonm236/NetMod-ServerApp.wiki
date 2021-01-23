@@ -6,8 +6,8 @@ https://github.com/nielsonm236/NetMod-ServerApp
 ## Quick Help:
 
 ## Configuration
-![Configuration help](./images/Configuration_Help.png)
-![Features help](./images/Features_Help.png)
+![Configuration Help](./images/Configuration_Help.png)
+![Features Help](./images/Features_Help.png)
 
 ## IO Control
 ![IO Control help](./images/IO_Control_Help.png)
