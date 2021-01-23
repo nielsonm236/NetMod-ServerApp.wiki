@@ -2,6 +2,9 @@ Welcome to the NetMod-ServerApp wiki!
 
 The "Network Module Manual" in Word/ODT/PDF format on the opening GitHub page provides detailed instructions on how to program and use the Network Module. Link:
 https://github.com/nielsonm236/NetMod-ServerApp
+
+Quick Help:
+
 For a quick Help reference I recommend the "Screenshots and Usage" section.
 
 YouTube videos are available that demonstrate the re-programmed module and show how to do the programming. The Browser GUI has evolved quickly so these videos are a little out of date but should still be useful.
