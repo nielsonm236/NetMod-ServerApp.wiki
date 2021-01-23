@@ -6,7 +6,7 @@ https://github.com/nielsonm236/NetMod-ServerApp
 Quick Help:
 For a quick Help reference I recommend the "Screenshots and Usage" section.
 
-https://github.com/nielsonm236/NetMod-ServerApp/tree/master/Wiki_images/IO_Control_Help.png
+[[https://github.com/nielsonm236/NetMod-ServerApp/tree/master/Wiki_images/IO_Control_Help.png|alt=IO_Control_Help]]
 
 YouTube videos are available that demonstrate the re-programmed module and show how to do the programming. The Browser GUI has evolved quickly so these videos are a little out of date but should still be useful.
 
