@@ -7,6 +7,10 @@ https://github.com/nielsonm236/NetMod-ServerApp
 
 ## Configuration
 ![Configuration Help](./images/Configuration_Help.png)
+## MAC Help
+
+![MAC Help](./images/MAC_Help.png)
+
 ## Features Settings
 ![Features Help](./images/Features_Help.png)
 
@@ -15,9 +19,6 @@ https://github.com/nielsonm236/NetMod-ServerApp
 
 You should change the IO Type first (Input/Output/Disable), THEN Save, THEN come back and make changes to the Invert and Boot State settings.
 
-
-## MAC Help
-![MAC Help](./images/MAC_Help.png)
 
 ## REST Help
 ![REST Help](./images/REST_Help.png)
