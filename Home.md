@@ -5,10 +5,15 @@ https://github.com/nielsonm236/NetMod-ServerApp
 
 ## Quick Help:
 
-## Configuration
+## Configuration - MQTT Firmware
 ![Configuration Help](./images/Configuration_Help.png)
 
 You should change the IO Type first (Input/Output/Disable), THEN Save, THEN come back and make changes to the Invert and Boot State settings.
+
+## Configuration - Browser Only Firmware
+![Configuration Help](./images/Configuration_Help_Browser_Only.png)
+
+You should change the IO Type first (Input/Output/Disable), THEN Save, THEN come back and make changes to the Invert and Boot State settings
 
 ## MAC Help
 ![MAC Help](./images/MAC_Help.png)
@@ -16,8 +21,11 @@ You should change the IO Type first (Input/Output/Disable), THEN Save, THEN come
 ## Features Settings
 ![Features Help](./images/Features_Help.png)
 
-## IO Control
+## IO Control - MQTT Firmware
 ![IO Control help](./images/IO_Control_Help.png)
+
+## IO Control - Browser Only Firmware
+![IO Control help](./images/IO_Control_Help_Browser_Only.png)
 
 ## REST Help
 ![REST Help](./images/REST_Help.png)
