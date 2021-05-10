@@ -31,13 +31,6 @@ You should change the IO Type first (Input/Output/Disable), THEN Save, THEN come
 ![REST Help](./images/REST_Help.png)
 
 ## YouTube
-YouTube videos are available that demonstrate the re-programmed module and show how to do the programming. The Browser GUI has evolved quickly so these videos are a little out of date but should still be useful.
+A YouTube video is available that demonstrate the re-programmed module and shows how to do the programming at https://youtu.be/cnLHd9GqplY
 
-Here's the first one:
-https://www.youtube.com/watch?v=-EmmJZlkIXQ
 
-A followup video has been added showing the 8 Output / 8 Input and 16 Input features: 
-https://www.youtube.com/watch?v=RPEyMfmF8_8
-
-And another video added showing where to buy materials and how to reprogram the module: 
-https://www.youtube.com/watch?v=qs8pDi7ET4s
