@@ -33,6 +33,6 @@ You should change the IO Type first (Input/Output/Disable), THEN Save, THEN come
 ![REST Help](./images/REST_Help.png)
 
 ## YouTube
-A YouTube video (updated 5/9/2021) is available that demonstrate the re-programmed module and shows how to do the programming at https://youtu.be/cnLHd9GqplY
+A YouTube video (updated 5/9/2021) is available that demonstrates the re-programmed module and shows how to do the programming at https://youtu.be/cnLHd9GqplY
 
 
