@@ -1,6 +1,6 @@
 # Welcome to the NetMod-ServerApp wiki!
 
-The "Network Module Manual" in Word/ODT/PDF format on the opening GitHub page provides detailed instructions on how to program and use the Network Module. Link:
+The "Network Module Manual" in Word, ODT, and PDF format is provided with each release. The manual provides detailed instructions on how to program and use the Network Module. Link:
 https://github.com/nielsonm236/NetMod-ServerApp
 
 If you have specific issues it is best to write them up in the Issues section. Don't worry if they turn out to be minor ... the Issue can always be closed. But writing them up there sometimes helps others as they may have the same questions. Also, you can contact me directly at nielsonm.projects@gmail.com.
