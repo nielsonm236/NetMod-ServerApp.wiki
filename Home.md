@@ -10,12 +10,12 @@ If you have specific issues it is best to write them up in the Issues section. D
 ## Configuration - MQTT Firmware
 ![Configuration Help](./images/Configuration_Help.png)
 
-You should change the IO Type first (Input/Output/Disable), THEN Save, THEN come back and make changes to the Invert and Boot State settings.
+You should change the IO Type first (Input/Output/Disable/Linked), THEN Save, THEN come back and make changes to the Invert and Boot State settings.
 
 ## Configuration - Browser Only Firmware
 ![Configuration Help](./images/Configuration_Help_Browser_Only.png)
 
-You should change the IO Type first (Input/Output/Disable), THEN Save, THEN come back and make changes to the Invert and Boot State settings
+You should change the IO Type first (Input/Output/Disable/Linked), THEN Save, THEN come back and make changes to the Invert and Boot State settings
 
 ## MAC Help
 ![MAC Help](./images/MAC_Help.png)
