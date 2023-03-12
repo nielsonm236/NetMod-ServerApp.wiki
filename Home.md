@@ -8,12 +8,22 @@ If you have specific issues it is best to write them up in the Issues section. D
 ## Quick Help:
 
 ## Configuration - MQTT Firmware
-![Configuration Help](./images/Configuration_Help.png)
+![Configuration Help](./images/MQTT_Configuration_Help.png)
+
+You should change the IO Type first (Input/Output/Disable/Linked), THEN Save, THEN come back and make changes to the Invert and Boot State settings.
+
+## PCF8574 Configuration - MQTT Firmware
+![Configuration Help](./images/MQTT_Configuration_PCF8574_Help.png)
 
 You should change the IO Type first (Input/Output/Disable/Linked), THEN Save, THEN come back and make changes to the Invert and Boot State settings.
 
 ## Configuration - Browser Only Firmware
-![Configuration Help](./images/Configuration_Help_Browser_Only.png)
+![Configuration Help](./images/Browser_Configuration_Help.png)
+
+You should change the IO Type first (Input/Output/Disable/Linked), THEN Save, THEN come back and make changes to the Invert and Boot State settings
+
+## PCF8574 Configuration - Browser Only Firmware
+![Configuration Help](./images/Browser_Configuration_PCF8574_Help.png)
 
 You should change the IO Type first (Input/Output/Disable/Linked), THEN Save, THEN come back and make changes to the Invert and Boot State settings
 
@@ -24,10 +34,16 @@ You should change the IO Type first (Input/Output/Disable/Linked), THEN Save, TH
 ![Features Help](./images/Features_Help.png)
 
 ## IO Control - MQTT Firmware
-![IO Control help](./images/IO_Control_Help.png)
+![IO Control help](./images/MQTT_IO_Control_Help.png)
+
+## PCF8574 IO Control - MQTT Firmware
+![IO Control help](./images/MQTT_IO_Control_PCF8574_Help.png)
 
 ## IO Control - Browser Only Firmware
-![IO Control help](./images/IO_Control_Help_Browser_Only.png)
+![IO Control help](./images/Browser_IO_Control_Help.png)
+
+## PCF8574 IO Control - Browser Only Firmware
+![IO Control help](./images/Browser_IO_Control_PCF8574_Help.png)
 
 ## REST Help
 ![REST Help](./images/REST_Help.png)
