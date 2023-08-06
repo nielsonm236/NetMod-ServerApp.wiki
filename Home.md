@@ -18,7 +18,8 @@ You should change the IO Type first (Input/Output/Disable/Linked), THEN Save, TH
 You should change the IO Type first (Input/Output/Disable/Linked), THEN Save, THEN come back and make changes to the Invert and Boot State settings.
 
 ## Configuration - Browser Only Firmware
-![Configuration Help](./images/Browser_Configuration_Help.png)
+![Configuration Help](./images/Browser_Configuration_HelpPart1.png)
+![Configuration Help](./images/Browser_Configuration_HelpPart2.png)
 
 You should change the IO Type first (Input/Output/Disable/Linked), THEN Save, THEN come back and make changes to the Invert and Boot State settings
 
