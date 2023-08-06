@@ -8,7 +8,8 @@ If you have specific issues it is best to write them up in the Issues section. D
 ## Quick Help:
 
 ## Configuration - MQTT Firmware
-![Configuration Help](./images/MQTT_Configuration_Help.png)
+![Configuration Help](./images/MQTT_Configuration_HelpPart1.png)
+![Configuration Help](./images/MQTT_Configuration_HelpPart2.png)
 
 You should change the IO Type first (Input/Output/Disable/Linked), THEN Save, THEN come back and make changes to the Invert and Boot State settings.
 
@@ -35,7 +36,8 @@ You should change the IO Type first (Input/Output/Disable/Linked), THEN Save, TH
 ![Features Help](./images/Features_Help.png)
 
 ## IO Control - MQTT Firmware
-![IO Control help](./images/MQTT_IO_Control_Help.png)
+![IO Control help](./images/MQTT_IO_Control_HelpPart1.png)
+![IO Control help](./images/MQTT_IO_Control_HelpPart2.png)
 
 ## PCF8574 IO Control - MQTT Firmware
 ![IO Control help](./images/MQTT_IO_Control_PCF8574_Help.png)
@@ -47,9 +49,14 @@ You should change the IO Type first (Input/Output/Disable/Linked), THEN Save, TH
 ![IO Control help](./images/Browser_IO_Control_PCF8574_Help.png)
 
 ## REST Help
-![REST Help](./images/REST_Help.png)
+![REST Help](./images/REST_HelpPart1.png)
+![REST Help](./images/REST_HelpPart2.png)
+![REST Help](./images/REST_HelpPart3.png)
+
+## Short Form IO State Help
+![REST Help](./images/Short_Form_IO_State_Help.png)
 
 ## YouTube
-A YouTube video (updated 5/9/2021) is available that demonstrates the re-programmed module and shows how to do the programming at https://youtu.be/cnLHd9GqplY
+A YouTube video (updated 5/9/2021) is available that demonstrates the re-programmed module and shows how to do the programming. The video is slightly outdated so I recommend using the instructions in the video with regard to finding the actual programming files. See the video at https://youtu.be/cnLHd9GqplY
 
 
