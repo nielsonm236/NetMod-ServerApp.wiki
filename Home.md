@@ -18,19 +18,19 @@ You should change the IO Type first (Input/Output/Disable/Linked), THEN Save, TH
 
 
 
-## Configuration - MQTT Firmware
-![Configuration Help](./images/MQTT_Configuration_HelpPart1.png)
-![Configuration Help](./images/MQTT_Configuration_HelpPart2.png)
+## Configuration - MQTT Home Assistant Firmware
+![Configuration Help](./images/MQTT_Home_Configuration_HelpPart1.png)
+![Configuration Help](./images/MQTT_Home_Configuration_HelpPart2.png)
 
 You should change the IO Type first (Input/Output/Disable/Linked), THEN Save, THEN come back and make changes to the Invert and Boot State settings.
 
-## IO Control - MQTT Firmware
+## IO Control - MQTT Home Assistant Firmware
 ![IO Control help](./images/MQTT_IO_Control_HelpPart1.png)
 ![IO Control help](./images/MQTT_IO_Control_HelpPart2.png)
 
 
 
-## If you add a PCF8574 IO Expander the following applies:
+## If you add a PCF8574 IO Expander the following applies to Browser Only and MQTT Home Assistant firmware:
 
 ## PCF8574 Configuration - Browser Only Firmware
 ![Configuration Help](./images/Browser_Configuration_PCF8574_Help.png)
@@ -42,13 +42,25 @@ You should change the IO Type first (Input/Output/Disable/Linked), THEN Save, TH
 
 
 
-## PCF8574 Configuration - MQTT Firmware
-![Configuration Help](./images/MQTT_Configuration_PCF8574_Help.png)
+## PCF8574 Configuration - MQTT Home Assistant Firmware
+![Configuration Help](./images/MQTT_Home_Configuration_PCF8574_Help.png)
 
 You should change the IO Type first (Input/Output/Disable/Linked), THEN Save, THEN come back and make changes to the Invert and Boot State settings.
 
-## PCF8574 IO Control - MQTT Firmware
-![IO Control help](./images/MQTT_IO_Control_PCF8574_Help.png)
+## PCF8574 IO Control - MQTT Home Assistant Firmware
+![IO Control help](./images/MQTT_Home_IO_Control_PCF8574_Help.png)
+
+
+
+## Configuration - MQTT Domoticz Firmware
+![Configuration Help](./images/MQTT_Domo_Configuration_HelpPart1.png)
+![Configuration Help](./images/MQTT_Domo_Configuration_HelpPart2.png)
+![Configuration Help](./images/MQTT_Domo_Configuration_HelpPart3.png)
+
+You should change the IO Type first (Input/Output/Disable/Linked), THEN Save, THEN come back and make changes to the Invert and Boot State settings.
+
+## IO Control - MQTT Domoticz Firmware
+![IO Control help](./images/MQTT_Domo_IO_Control_Help.png)
 
 
 
@@ -68,6 +80,6 @@ You should change the IO Type first (Input/Output/Disable/Linked), THEN Save, TH
 ![REST Help](./images/Short_Form_IO_State_Help.png)
 
 ## YouTube
-A YouTube video (updated 5/9/2021) is available that demonstrates the re-programmed module and shows how to do the programming. The video is slightly outdated so I recommend using the instructions in the video with regard to finding the actual programming files. See the video at https://youtu.be/cnLHd9GqplY
+A YouTube video (updated 5/9/2021) is available that demonstrates the re-programmed module and shows how to do the programming. The video is slightly outdated so I recommend using the instructions in the video with regard to finding and installing the programming files. See the video at https://youtu.be/cnLHd9GqplY
 
 
